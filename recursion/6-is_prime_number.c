@@ -28,7 +28,7 @@ int is_prime_number_index(int n, int i)
 	{
 		if (n % i == 0)
 			return (0);
-		return(is_prime_number_index(n, i + 1));
+		return (is_prime_number_index(n, i + 1));
 	}
 	return (1);
 }
